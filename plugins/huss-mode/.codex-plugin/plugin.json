@@ -1,0 +1,9 @@
+{
+  "name": "huss-mode",
+  "version": "0.1.0",
+  "description": "Play the Roblox HUSS HUSS HUSS sound when Codex finishes responding.",
+  "author": { "name": "Sumit Aryal" },
+  "license": "MIT",
+  "hooks": "./hooks/codex.json",
+  "interface": { "displayName": "HussMode" }
+}

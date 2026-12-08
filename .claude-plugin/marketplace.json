@@ -1,0 +1,14 @@
+{
+  "name": "hussmode",
+  "owner": {
+    "name": "Sumit Aryal"
+  },
+  "plugins": [
+    {
+      "name": "huss-mode",
+      "source": "./plugins/huss-mode",
+      "description": "Play the Roblox HUSS HUSS HUSS sound when Claude Code finishes responding."
+    }
+  ],
+  "description": "Completion sounds for coding agents."
+}

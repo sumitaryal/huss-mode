@@ -1,0 +1,16 @@
+{
+  "hooks": {
+    "Stop": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "p=$(command -v python3); case \"$p\" in /*) exec \"$p\" -I \"$PLUGIN_ROOT/hooks/huss.py\" codex;; esac; printf '%s\\n' '{}'",
+            "commandWindows": "powershell.exe -NoProfile -NonInteractive -Command \"if (Get-Command py.exe -CommandType Application -ErrorAction SilentlyContinue) { & py.exe -3 -I (Join-Path ([Environment]::GetEnvironmentVariable('PLUGIN_ROOT')) 'hooks/huss.py') codex } else { Write-Output '{}' }\"",
+            "timeout": 3
+          }
+        ]
+      }
+    ]
+  }
+}

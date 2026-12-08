@@ -1,0 +1,10 @@
+{
+  "name": "huss-mode",
+  "version": "0.1.0",
+  "description": "Play the Roblox HUSS HUSS HUSS sound when Claude Code finishes responding.",
+  "license": "MIT",
+  "hooks": "./hooks/claude.json",
+  "author": {
+    "name": "Sumit Aryal"
+  }
+}

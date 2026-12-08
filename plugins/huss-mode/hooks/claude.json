@@ -1,0 +1,48 @@
+{
+  "hooks": {
+    "UserPromptSubmit": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "if [ -n \"$WINDIR$windir\" ]; then p=$(command -v py); set -- -3; else p=$(command -v python3); set --; fi; case \"$p\" in /*|[A-Za-z]:/*) exec \"$p\" \"$@\" -I \"$CLAUDE_PLUGIN_ROOT/hooks/huss.py\" claude;; esac",
+            "timeout": 3
+          }
+        ]
+      }
+    ],
+    "Stop": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "if [ -n \"$WINDIR$windir\" ]; then p=$(command -v py); set -- -3; else p=$(command -v python3); set --; fi; case \"$p\" in /*|[A-Za-z]:/*) exec \"$p\" \"$@\" -I \"$CLAUDE_PLUGIN_ROOT/hooks/huss.py\" claude;; esac",
+            "timeout": 3
+          }
+        ]
+      }
+    ],
+    "StopFailure": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "if [ -n \"$WINDIR$windir\" ]; then p=$(command -v py); set -- -3; else p=$(command -v python3); set --; fi; case \"$p\" in /*|[A-Za-z]:/*) exec \"$p\" \"$@\" -I \"$CLAUDE_PLUGIN_ROOT/hooks/huss.py\" claude;; esac",
+            "timeout": 3
+          }
+        ]
+      }
+    ],
+    "SessionEnd": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "if [ -n \"$WINDIR$windir\" ]; then p=$(command -v py); set -- -3; else p=$(command -v python3); set --; fi; case \"$p\" in /*|[A-Za-z]:/*) exec \"$p\" \"$@\" -I \"$CLAUDE_PLUGIN_ROOT/hooks/huss.py\" claude;; esac",
+            "timeout": 3
+          }
+        ]
+      }
+    ]
+  }
+}
